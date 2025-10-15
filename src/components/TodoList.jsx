@@ -106,7 +106,7 @@ export default function TodoList() {
             Todo List (Firebase)
           </h1>
           <p className="text-gray-500 text-center mt-2">
-            {completedCount} dari {todos.length} tugas selesai
+            {todos.length} Dari {completedCount} Tugas Selesai
           </p>
         </div>
 
