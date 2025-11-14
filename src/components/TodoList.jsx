@@ -121,7 +121,7 @@ export default function TodoList() {
           />
           <button
             onClick={handleAddTodo}
-            className="bg-blue-500 text-white px-6 py-3 rounded-r-lg hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">
+            className="bg-blue-500 text-white px-6 py-3 rounded-r-lg hover  :bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors">
             Tambah
           </button>
         </div>
